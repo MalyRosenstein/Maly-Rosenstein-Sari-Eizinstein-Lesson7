@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<cellphons>
+  <cellphon1 number="0583276588">
+    <converstion start_converstion="20.11.25 20:38" how_long="00:15" who="0548479856"></converstion>
+    <converstion start_converstion="21.11.25 22:50" how_long="00:04" who="0524689523"></converstion>
+    <converstion start_converstion="31.11.25 17:08" how_long="00:08" who="0578596321"></converstion>
+    <converstion start_converstion="05.11.25 14:32" how_long="00:30" who="0775404858" />
+    <converstion start_converstion="05.11.25 14:32" how_long="00:30" who="0775404858" />
+  </cellphon1>
+  <cellphon2 number="0548479856">
+    <converstion start_converstion="20.11.25 20:38" how_long="00:07" who="0583276588"></converstion>
+    <converstion start_converstion="21.12.25 14:25" how_long="02:02" who="0527184596"></converstion>
+    <converstion start_converstion="31.11.25 17:08" how_long="01:08" who="0533145896"></converstion>
+  </cellphon2>
+  <cellphon3 number="0583276859">
+    <converstion start_converstion="07.11.25 07:08" how_long="01:34" who="0584658795"></converstion>
+    <converstion start_converstion="21.12.25 17:25" how_long="00:04" who="0527184596"></converstion>
+    <converstion start_converstion="21.11.25 20:08" how_long="01:40" who="0533145896"></converstion>
+  </cellphon3>
+</cellphons>
